@@ -82,7 +82,7 @@
 
 			</build>
 		</profile>
-				<profile>
+		<profile>
 			<id>Smoke</id>
 			<build>
 				<plugins>
@@ -99,10 +99,9 @@
 					</plugin>
 
 				</plugins>
-
+	
 			</build>
 		</profile>
-		
 		<profile>
 			<id>Regression</id>
 			<build>
@@ -120,12 +119,8 @@
 					</plugin>
 
 				</plugins>
-
+	
 			</build>
 		</profile>
 	</profiles>
-	</profiles>
-	
-	
-
 </project>
