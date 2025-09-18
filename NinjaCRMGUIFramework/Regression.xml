@@ -11,8 +11,8 @@
 </listeners>
   <test thread-count="5" name="Test">
     <classes>
-      <class name="ProductTest.CreateProductTestCases"/>
-      <class name="CampaignTest.CreateCampaignTestCases"/>
+      <class name="ProductTest.CreateProductTest"/>
+      <class name="CampaignTest.CreateCampaignTest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
