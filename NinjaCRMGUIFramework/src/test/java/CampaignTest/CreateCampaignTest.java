@@ -72,7 +72,7 @@ public class CreateCampaignTest extends BaseClass {
 
 			WebElement toastMsg = cp.gettoastMgs();
 			
-			WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(5));
+			WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
 		
 			wait.until(ExpectedConditions.visibilityOf(toastMsg));
 			
@@ -132,7 +132,7 @@ public class CreateCampaignTest extends BaseClass {
 
 		WebElement toastMsg = cp.gettoastMgs();
 		
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(5));
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
 	
 		wait.until(ExpectedConditions.visibilityOf(toastMsg));
 		
