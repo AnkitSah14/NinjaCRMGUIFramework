@@ -142,7 +142,7 @@ String msg = toastMsg.getText();
 if (msg.contains("Successfully Added")) 
 
 {
-System.out.println("Campign created successfully");
+System.out.println("Campign created successfully so relax");
 } 
 
 else 
